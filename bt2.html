@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form Đặt Mua Tài Liệu Lập Trình</h1>
+    <form action="http://www.myserver.com" method="post">
+    
+    <label for="select">Chọn tài liệu:</label>
+    <select name="select" id="select">
+        <option selected value="html_css">Tài liệu môn HTML & CSS</option>
+        <option value="Tài liệu môn javascript">JavaScript</option>
+    </select>
+    <br/>
+    <label for="quantity">Số lượng:</label>
+    <input placeholder="1" type="number" id="quantity" name="quantity" min="1" max="100" />
+    <br/>
+
+    <label for="note">Ghi chú:</label>
+    <textarea id="note" name="note"></textarea>
+    <br/>
+
+    <label for="address">Địa chỉ giao hàng:</label>
+    <textarea type="text" id="address" name="address"></textarea>
+   
+    <br/>
+
+    <br>
+    <button>Đặt mua</button>
+
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://www.myserver.com" method="post">
+        <table>
+            
+            <tr>
+                <td>
+        <label for="fullname">Họ và tên:</label>
+        
+        </td>
+        <td>
+            <input type="text" id="fullname" name="fullname" />
+        <br/>
+
+            </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    <label for="date">Ngày sinh:</label>
+                </td>
+
+            <td>
+                <input type="date" id="birthdate" name="birthdate" />
+                 <br/>
+            </td>
+
+            </tr>
+            <tr>
+                <td>
+                    <label for="gender">Giới tính:</label>
+                </td>
+                <td>
+                    <input type="radio" name="gender" id="male">
+        <label for="male">Nam</label>
+        <input type="radio" name="gender" id="female">
+        <label for="female">Nữ</label>  
+        <br/>
+                </td>
+
+
+            </tr>
+            <tr>
+                <td><label for="cccd">Số Căn Cước công dân:</label></td>
+                <td> <input type="text" id="cccd" name="cccd" />
+        <br/></td>
+
+
+            </tr>
+            <tr>
+                <td><label for="cccd">Ngày cấp:</label></td>
+                <td><input type="date" id="cccd" name="cccd" />
+        <br/></td>
+            </tr>
+            <tr>
+                <td><label for="place">Nơi cấp:</label></td>
+                <td><input type="text" id="place" name="place" />
+        <br/></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Số điện thoại:</label></td>
+                <td><input type="tel" id="phone" name="phone" />
+        <br/></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="text" id="email" name="email" />
+        <br/></td>
+            </tr>
+            <tr>
+                <td><label for="address">Địa chỉ thường trú:</label></td>
+                <td><textarea name="address" id="address"></textarea>
+        <br/></td>
+            </tr>
+            <tr>
+                <td><label for="temp_address">Địa chỉ tạm trú:</label></td>
+                <td><input type="text" id="temp_address" name="temp_address" />
+        <br/></td>
+            </tr>
+            <tr>
+                <td> <label for="id_type">Loại căn cước công dân:</label></td>
+                <td>  <input type="radio" id="new" name="newcccd" />
+        <label for="new">Căn cước công dân mới</label>
+
+        <input type="radio" name="old" id="oldcccd">
+        <label for="oldcccd">Căn cước công dân cũ</label>
+        <br/></td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="dân tộc">Dân tộc:</label>
+                   
+                </td>
+                <td> <input type="text" id="dân tộc" name="dân tộc">
+        <br/></td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="ton_giao">Tôn giáo:</label>
+                </td>
+                <td><input type="text" id="ton_giao" name="ton_giao">
+        <br/></td>
+            </tr>
+            <tr>
+                <td><label for="quoc_tich">Quốc tịch:</label></td>
+
+                <td><input placeholder="Việt Nam" type="text" id="quoc_tich" name="quoc_tich" value="Việt Nam">
+        <br/></td>
+            </tr>
+         <tr>
+            <td><label for="hotenchame">Họ tên cha/ mẹ:</label></td>
+            <td><input type="text" id="hotenchame" name="hotenchame"></td>
+         </tr>
+
+         <tr>
+            <td><label for="cccdchame">Số CMND/CCCD của cha mẹ</label></td>
+            <td><input type="text" id="cccdchame" name="cccdchame"></td>
+         </tr>
+            <tr>
+                <td><label for="tinhthanhpho">Tỉnh/Thành Phố:</label></td>
+                <td>
+                    <select id="tinhthanhpho" name="tinhthanhpho">
+                    <option value="123">Chọn Tỉnh/Thành Phố</option>
+                </select></td>
+
+            
+        </table>
+
+        <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://www.myserver.com" method="post">
+    <label for="fullname">Họ và tên:</label>
+    <input type="text" id="fullname" name="fullname" />
+    <br/>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" />
+    <br/>
+
+    <label for="birthdate">Ngày sinh:</label>
+    <input type="date" id="birthdate" name="birthdate" />
+    <br/>
+
+    <label for="gender">Giới tính:</label>
+
+    <input type="radio" name="gender" id="male">
+    <label for="male">Nam</label>
+
+    <input type="radio" name="gender" id="female">
+    <label for="female">Nữ</label>
+    <br/>
+
+    <label for="phone">Số điện thoại:</label>
+    <input type="tel" id="phone" name="phone" />
+    <br/>
+
+    <label for="major">Chuyên ngành:</label>
+    <input type="text" id="major" name="major" />
+    <br/>
+
+    <label for="year">Năm nhập học:</label>
+    <input type="number" id="year" name="year" />
+    <br/>
+
+    <label for="gpa">Điểm GPA:</label>
+    <input type="number" id="gpa" name="gpa"  min="0" max="4.0" />
+    <br/>
+
+    <label for="address">Địa chỉ:</label>
+    <textarea id="address" name="address"></textarea>
+    <br/>
+
+    <label for="class">Lớp Học:</label>
+    <select id="class" name="class">
+        <option value="class 1">lớp 1</option>
+        <option value="class 2">lớp 2</option>
+        <option value="class 3">lớp 3</option>
+        <option value="class 4">lớp 4</option>
+        <option value="class 5">lớp 5</option>    
+    </select>
+    <br/>
+
+    <label for="regdate">Ngày đăng ký học:</label>
+    <input type="datetime-local" id="regdate" name="regdate" />
+    <br/>
+
+    <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>
